@@ -31,8 +31,9 @@ Aplikasi web (mobile-first, responsive) untuk menampilkan silsilah keluarga besa
 ### 1.4 Tim
 | Peran | Nama | Tanggung Jawab |
 |-------|------|----------------|
-| Product Owner & Developer | Ivan (Muhammad Arifin Dzikran) | Konsep, PRD, admin/developer pertama |
-| IT Developer | Yogi Satrianto | Backend, database, deployment |
+| Product Owner | Ivan (Muhammad Arifin Dzikran) | Konsep, PRD, design, admin/developer pertama |
+| Supervisor | Yogi Satrianto (kakak ipar Ivan) | Review, arahan, supervisi project |
+| IT Developer | Khoirul | Backend, database, deployment |
 
 ---
 
@@ -1529,9 +1530,12 @@ CREATE TABLE notifications (
 ## 24. CATATAN PENGEMBANGAN
 
 ### 24.1 Status Saat Ini
-- Project belum punya backend — fokus saat ini di frontend/mockup HTML
-- Co-developer IT: Yogi Satrianto (handle backend saat mulai production)
-- Ivan: product design, frontend, spesifikasi fitur
+- Mockup HTML selesai (v7.1)
+- Domain sudah dibeli: djoepridarmo.id
+- Nameserver sudah dikonfigurasi oleh Khoirul (tim IT)
+- Backend belum dikerjakan — Khoirul handle banyak project sekaligus, belum ada pergerakan
+- Ivan mengerjakan sendiri sambil menunggu / paralel dengan Khoirul
+- Yogi Satrianto (kakak ipar): posisi supervisor, bukan developer aktif
 
 ### 24.2 Aturan Dummy Data
 - Kalau butuh data contoh/placeholder, gunakan **nama fiktif Indonesia** (bukan nama asli anggota keluarga)
